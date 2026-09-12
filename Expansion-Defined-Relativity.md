@@ -1,4 +1,4 @@
-[Expansion Defined Relativity](https://expansion-defined-relativity.blogspot.com/2026/06/expansion-defined-relativity.html)
+[Expansion Defined Relativity (EDR): A Conceptual Framework for Time, Gravity, and Cosmic Structure](https://expansion-defined-relativity.blogspot.com/2026/06/expansion-defined-relativity.html)
 
 June 20, 2026
 
