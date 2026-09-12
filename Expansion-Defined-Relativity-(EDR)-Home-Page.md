@@ -26,4 +26,5 @@ Latest Paper (Version 10):
 [Expansion Defined Relativity Appendix (PDF)](https://edr.suttle.me.uk/2_Expansion_Defined_Relativity_Appendix_V10_PDF_260713.html)  |  [Download (ZIP)](https://edr.suttle.me.uk/2_Expansion_Defined_Relativity_Appendix_V10_260713.zip)
 
 [ResearchGate Expansion Defined Relativity Research](https://www.researchgate.net/profile/David-Suttle-2)
+
 [David Suttle — ORCID profile](https://orcid.org/0009-0002-1519-5229)
