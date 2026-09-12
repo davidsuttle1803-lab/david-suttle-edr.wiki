@@ -1,7 +1,11 @@
 June 20, 2026
+
 Author: David Suttle
+
 Version 10 - published 13th July 2026
+
 Website: [edr.suttle.me.uk](https://edr.suttle.me.uk/) 
+
 Email: mailto:edr@suttle.me.uk
 
 [Expansion Defined Relativity (EDR)](https://edr.suttle.me.uk/1_Expansion_Defined_Relativity_V10_260713.html) is an alternative conceptual framework exploring whether a single underlying mechanism - differential expansion setting the local rate of time - may explain several persistent observational tensions within modern cosmology. These include the Hubble tension, unexpectedly mature early galaxies observed by the James Webb Space Telescope, galaxy rotation behaviour, galactic evolution, and aspects of large-scale cosmic structure, reducing the need for additional dark components.
