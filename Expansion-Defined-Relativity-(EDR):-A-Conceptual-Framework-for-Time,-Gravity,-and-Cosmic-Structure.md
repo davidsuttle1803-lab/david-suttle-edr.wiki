@@ -1,5 +1,3 @@
-[The Paper](https://edr.suttle.me.uk/1_Expansion_Defined_Relativity_V10_260713.html)
-
 June 20, 2026
 
 Author: David Suttle
