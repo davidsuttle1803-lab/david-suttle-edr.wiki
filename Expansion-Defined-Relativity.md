@@ -1,5 +1,5 @@
-Expansion Defined Relativity
-[June 20, 2026](https://expansion-defined-relativity.blogspot.com/2026/06/expansion-defined-relativity.html)
+[Expansion Defined Relativity](https://expansion-defined-relativity.blogspot.com/2026/06/expansion-defined-relativity.html)
+June 20, 2026
 Author: David Suttle
 Version 10 - published 13th July 2026
 Website: [edr.suttle.me.uk](https://edr.suttle.me.uk/) 
@@ -17,7 +17,9 @@ The work is presented as an early-stage conceptual framework intended to stimula
 
 Latest Paper (Version 10):
 [Read the Expansion Defined Relativity Paper](https://edr.suttle.me.uk/1_Expansion_Defined_Relativity_V10_260713.html)
+
 [Expansion Defined Relativity (PDF)](https://edr.suttle.me.uk/1_Expansion_Defined_Relativity_V10_PDF_260713.html)  |  [Download (ZIP)](https://edr.suttle.me.uk/1_Expansion_Defined_Relativity_V10_260713.zip)
+
 [Expansion Defined Relativity Appendix (PDF)](https://edr.suttle.me.uk/2_Expansion_Defined_Relativity_Appendix_V10_PDF_260713.html)  |  [Download (ZIP)](https://edr.suttle.me.uk/2_Expansion_Defined_Relativity_Appendix_V10_260713.zip)
 
 [ResearchGate Expansion Defined Relativity Research](https://www.researchgate.net/profile/David-Suttle-2)
